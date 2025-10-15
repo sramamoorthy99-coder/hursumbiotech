@@ -1,0 +1,297 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HARSUM BIOTECH - Experts in Biofertilizer and Spirulina Cultivation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        header {
+            background: linear-gradient(135deg, #2e7d32, #4caf50);
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        .nav-links li {
+            margin-left: 2rem;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: #a5d6a7;
+        }
+        .hero {
+            background: linear-gradient(rgba(46, 125, 50, 0.8), rgba(76, 175, 80, 0.8)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100%" height="100%" fill="url(%23grain)"/></svg>');
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 80px;
+        }
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            animation: fadeInUp 1s ease-out;
+        }
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+        .cta-button {
+            background: #ffeb3b;
+            color: #2e7d32;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            transition: transform 0.3s, box-shadow 0.3s;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 235, 59, 0.4);
+        }
+        section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .about, .spirulina, .biofertilizer {
+            background: white;
+            margin: 2rem 0;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: #2e7d32;
+            margin-bottom: 1rem;
+        }
+        .section-header p {
+            font-size: 1.1rem;
+            color: #666;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .card {
+            background: #f1f8e9;
+            padding: 2rem;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card h3 {
+            color: #2e7d32;
+            margin-bottom: 1rem;
+        }
+        footer {
+            background: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            section {
+                padding: 3rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">HARSUM BIOTECH</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#spirulina">Spirulina</a></li>
+                <li><a href="#biofertilizer">Biofertilizer</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Empowering Sustainable Agriculture</h1>
+            <p>Leading Consultancy in Biofertilizer and Spirulina Cultivation</p>
+            <a href="#about" class="cta-button">Discover Our Expertise</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="section-header">
+            <h2>Our Consultancy Excellence</h2>
+            <p>At HARSUM BIOTECH, we bring decades of expertise to revolutionize your agricultural practices.</p>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Expert Guidance</h3>
+                <p>Our team of seasoned agronomists and biotechnologists provides tailored advice for optimal spirulina and biofertilizer integration.</p>
+            </div>
+            <div class="card">
+                <h3>Sustainable Solutions</h3>
+                <p>We prioritize eco-friendly methods that enhance soil health and boost yields without compromising the environment.</p>
+            </div>
+            <div class="card">
+                <h3>Innovative Training</h3>
+                <p>Comprehensive workshops and hands-on training ensure your team masters advanced cultivation techniques.</p>
+            </div>
+            <div class="card">
+                <h3>Proven Results</h3>
+                <p>With a track record of 30% average yield increases for our clients, we deliver measurable success.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="spirulina" class="spirulina">
+        <div class="section-header">
+            <h2>Spirulina Cultivation Mastery</h2>
+            <p>Unlock the superfood potential of spirulina with our specialized consultancy.</p>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Nutritional Powerhouse</h3>
+                <p>Rich in vitamins, minerals, fatty acids, and phycocyanin – a potent antioxidant and anti-inflammatory protein.<grok:render card_id="aa2536" card_type="citation_card" type="render_inline_citation">
+<argument name="citation_id">4</argument>
+</grok:render></p>
+            </div>
+            <div class="card">
+                <h3>Easy Home & Commercial Growth</h3>
+                <p>Thrives in simple setups; our guidance ensures sustainability, cost-effectiveness, and high nutritional yields.<grok:render card_id="00a44f" card_type="citation_card" type="render_inline_citation">
+<argument name="citation_id">2</argument>
+</grok:render></p>
+            </div>
+            <div class="card">
+                <h3>Optimal Conditions</h3>
+                <p>We optimize pH, light, and nutrients for robust growth, turning spirulina into a viable livelihood enhancer.<grok:render card_id="efea73" card_type="citation_card" type="render_inline_citation">
+<argument name="citation_id">0</argument>
+</grok:render></p>
+            </div>
+            <div class="card">
+                <h3>Versatile Applications</h3>
+                <p>From food supplements to ecosystem sustainers, spirulina supports resource cycling and health benefits.<grok:render card_id="7e9e33" card_type="citation_card" type="render_inline_citation">
+<argument name="citation_id">1</argument>
+</grok:render></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="biofertilizer" class="biofertilizer">
+        <div class="section-header">
+            <h2>Biofertilizer Innovation</h2>
+            <p>Harness microbial magic for superior soil fertility and crop productivity.</p>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Types & Microbes</h3>
+                <p>Featuring nitrogen-fixing bacteria, phosphate solubilizers, and mycorrhizae for comprehensive soil enhancement.<grok:render card_id="51ffd4" card_type="citation_card" type="render_inline_citation">
+<argument name="citation_id">6</argument>
+</grok:render></p>
+            </div>
+            <div class="card">
+                <h3>Yield Boost</h3>
+                <p>Increase harvests by 10-40% through better nutrient uptake, protein, and vitamin enrichment.<grok:render card_id="fa36a7" card_type="citation_card" type="render_inline_citation">
+<argument name="citation_id">7</argument>
+</grok:render></p>
+            </div>
+            <div class="card">
+                <h3>Soil Health</h3>
+                <p>Improves structure, biodiversity, and water retention for long-term agricultural resilience.<grok:render card_id="546d26" card_type="citation_card" type="render_inline_citation">
+<argument name="citation_id">8</argument>
+</grok:render></p>
+            </div>
+            <div class="card">
+                <h3>Easy Application</h3>
+                <p>Simply inoculate seeds or soil; our protocols ensure seamless integration into your farming routine.<grok:render card_id="7d300c" card_type="citation_card" type="render_inline_citation">
+<argument name="citation_id">5</argument>
+</grok:render></p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>&copy; 2025 HARSUM BIOTECH. All rights reserved. | Contact: info@harsumbiotech.com | +1-234-567-8900</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+```
